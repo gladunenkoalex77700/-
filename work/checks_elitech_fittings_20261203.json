@@ -1,0 +1,67 @@
+[
+  {
+    "sku": "84552353",
+    "url": "https://elitech.ru/catalog/product/fiting-0704-023100/",
+    "status": "ПОДТВЕРЖДЕНО",
+    "competitor_name": "Фитинг (переходник) ELITECH 0704.023100",
+    "brand": "ELITECH",
+    "model": "0704.023100",
+    "price": 299,
+    "match": "ELITECH переходник 1/4 М, ёлочка 10 мм и обжимное кольцо 10×15 мм",
+    "evidence": "Живая карточка производителя ELITECH 03.12.2026: переходник 1/4 М, ёлочка 10 мм и обжимное кольцо 10×15 мм; цена 299 ₽, отображался регион Москва.",
+    "source": "elitech.ru: живая карточка 03.12.2026; Москва",
+    "competitor": "ELITECH (elitech.ru)"
+  },
+  {
+    "sku": "84552354",
+    "url": "https://elitech.ru/catalog/product/fiting-0704-022900/",
+    "status": "ПОДТВЕРЖДЕНО",
+    "competitor_name": "Фитинг (переходник) ELITECH 0704.022900",
+    "brand": "ELITECH",
+    "model": "0704.022900",
+    "price": 199,
+    "match": "ELITECH переходник 1/4 М, ёлочка 6 мм и кольцо 6×11 мм",
+    "evidence": "Живая карточка производителя ELITECH 03.12.2026: переходник 1/4 М, ёлочка 6 мм и кольцо 6×11 мм; цена 199 ₽, отображался регион Москва.",
+    "source": "elitech.ru: живая карточка 03.12.2026; Москва",
+    "competitor": "ELITECH (elitech.ru)"
+  },
+  {
+    "sku": "89439506",
+    "url": "https://elitech.ru/catalog/product/fiting-0704-023000/",
+    "status": "ПОДТВЕРЖДЕНО",
+    "competitor_name": "Фитинг (переходник) ELITECH 0704.023000",
+    "brand": "ELITECH",
+    "model": "0704.023000",
+    "price": 229,
+    "match": "ELITECH переходник 1/4 М, ёлочка 8 мм и кольцо 8×13 мм",
+    "evidence": "Живая карточка производителя ELITECH 03.12.2026: переходник 1/4 М, ёлочка 8 мм и кольцо 8×13 мм; цена 229 ₽, отображался регион Москва.",
+    "source": "elitech.ru: живая карточка 03.12.2026; Москва",
+    "competitor": "ELITECH (elitech.ru)"
+  },
+  {
+    "sku": "84552364",
+    "url": "https://elitech.ru/catalog/product/fiting-0704-017800/",
+    "status": "ПОДТВЕРЖДЕНО",
+    "competitor_name": "Фитинг (переходник) ELITECH 0704.017800",
+    "brand": "ELITECH",
+    "model": "0704.017800",
+    "price": 549,
+    "match": "ELITECH рапид муфта с резьбой 3/8 П, одна штука",
+    "evidence": "Живая карточка производителя ELITECH 03.12.2026: рапид муфта с резьбой 3/8 П, одна штука; цена 549 ₽, отображался регион Москва.",
+    "source": "elitech.ru: живая карточка 03.12.2026; Москва",
+    "competitor": "ELITECH (elitech.ru)"
+  },
+  {
+    "sku": "84552368",
+    "url": "https://elitech.ru/catalog/product/fiting-0704-019100/",
+    "status": "ПОДТВЕРЖДЕНО",
+    "competitor_name": "Фитинг (переходник) ELITECH 0704.019100",
+    "brand": "ELITECH",
+    "model": "0704.019100",
+    "price": 269,
+    "match": "ELITECH рапид штуцер с резьбой 3/8 М",
+    "evidence": "Живая карточка производителя ELITECH 03.12.2026: рапид штуцер с резьбой 3/8 М; цена 269 ₽, отображался регион Москва.",
+    "source": "elitech.ru: живая карточка 03.12.2026; Москва",
+    "competitor": "ELITECH (elitech.ru)"
+  }
+]
