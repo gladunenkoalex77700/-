@@ -1,0 +1,68 @@
+[
+  {
+    "sku": "89441495",
+    "url": "https://www.tehnodrom.ru/catalog/detail/bita_dlya_shurupoverta_pz1kh50_mm_2_sht_up_kranz/",
+    "status": "ПОДТВЕРЖДЕНО",
+    "competitor_name": "Бита для шуруповерта PZ1х50 мм (2 шт./уп.) Kranz",
+    "brand": "KRANZ",
+    "model": "",
+    "price": 199,
+    "match": "KRANZ PZ1, 50 мм, упаковка 2 шт.",
+    "evidence": "Карточка Технодрома, Владивосток, 03.12.2026: PZ1, длина 50 мм, 2 шт. в упаковке; 199 ₽ за упаковку."
+  },
+  {
+    "sku": "89441496",
+    "url": "https://www.tehnodrom.ru/catalog/detail/bita_dlya_shurupoverta_hex_4kh50mm_upak_2_sht_kranz/",
+    "status": "ПОДТВЕРЖДЕНО",
+    "competitor_name": "Бита для шуруповерта HEX-4х50мм (упак. 2 шт.) Kranz",
+    "brand": "KRANZ",
+    "model": "KR-92-0422-1",
+    "price": 199,
+    "match": "KRANZ HEX4, 50 мм, упаковка 2 шт.",
+    "evidence": "Карточка Технодрома, Владивосток, 03.12.2026: HEX4, длина 50 мм, 2 шт. в упаковке; 199 ₽ за упаковку."
+  },
+  {
+    "sku": "84552353",
+    "url": "https://www.tehnodrom.ru/catalog/detail/fiting_pnevmo_1_4_m_elochka_10mm_koltso_10_15mm_elitech/",
+    "status": "ПОДТВЕРЖДЕНО",
+    "competitor_name": "Фитинг пневмо 1/4 М-елочка 10 мм, кольцо 10–15 мм, ELITECH",
+    "brand": "ELITECH",
+    "model": "0704.023100",
+    "price": 399,
+    "match": "ELITECH переходник 1/4 М, елочка 10 мм, обжимное кольцо",
+    "evidence": "Карточка Технодрома, Владивосток, 03.12.2026: 1/4 М, елочка 10 мм, кольцо 10–15 мм, 399 ₽ за шт."
+  },
+  {
+    "sku": "89439514",
+    "url": "https://www.tehnodrom.ru/catalog/detail/fiting_pnevmo_1_4_p_elochka_10mm_koltso_10_15mm_elitech/",
+    "status": "ПОДТВЕРЖДЕНО",
+    "competitor_name": "Фитинг пневмо 1/4 П-елочка 10 мм, кольцо 10–15 мм, ELITECH",
+    "brand": "ELITECH",
+    "model": "0704.023700",
+    "price": 319,
+    "match": "ELITECH переходник 1/4 П, елочка 10 мм, обжимное кольцо",
+    "evidence": "Карточка Технодрома, Владивосток, 03.12.2026: 1/4 П, елочка 10 мм, кольцо 10–15 мм, 319 ₽ за шт."
+  },
+  {
+    "sku": "89419117",
+    "url": "https://www.tehnodrom.ru/catalog/detail/sverlo_po_metallu_5_0kh86kh52_mm_hss_din338_kranz/",
+    "status": "НА ПРОВЕРКУ",
+    "competitor_name": "Сверло по металлу 5,0х86х52 мм HSS DIN338 Kranz",
+    "brand": "KRANZ",
+    "model": "",
+    "price": 99,
+    "match": "KRANZ, сверло по металлу 5×86×52 мм",
+    "evidence": "Карточка Технодрома открыта 03.12.2026, 99 ₽ за шт.; указана HSS, но марки стали Р6М5/M2 из просмотренных фрагментов не подтверждены. Исходный подтип указан как сверло по бетону, название — по металлу; уточнить."
+  },
+  {
+    "sku": "85562585",
+    "url": "https://www.tehnodrom.ru/catalog/detail/komplekt_dlya_ushm_gayka_m14_s_opornym_flantsem_vertextools/",
+    "status": "НА ПРОВЕРКУ",
+    "competitor_name": "Комплект для УШМ, гайка М14 с опорным фланцем, VERTEXTOOLS",
+    "brand": "VERTEXTOOLS",
+    "model": "",
+    "price": 169,
+    "match": "VERTEXTOOLS, гайка М14 с опорным фланцем для УШМ",
+    "evidence": "Архив Технодрома: название совпадает, но живая карточка 03.12.2026 не открылась; цена 169 ₽ из архивной выгрузки, требуется проверить карточку и совместимость."
+  }
+]

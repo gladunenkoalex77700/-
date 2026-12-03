@@ -27,7 +27,7 @@ for x in checks:
   row=append(u,[sku,name,x['competitor_name'],'Лемана Про','конкурент',url,'Совпадает: '+x['match']+'. '+x['evidence']]);u.cell(row,4).hyperlink=f'https://lemanapro.ru/product/{sku}/';u.cell(row,5).hyperlink=url
   row=append(d,[sku,name,brand,x['model'],competitor,x['competitor_name'],'ссылка',url,x['price'],x['match'],x['evidence'],'выгрузка Технодрома и живая проверка 03.12.2026']);d.cell(row,7).hyperlink=url
  else:
-  row=append(c,[x['status'],sku,name,brand,'Лемана Про',competitor,x['competitor_name'],x['brand'],x['model'],'конкурент',url,x['match'],x['evidence'],'выгрузка Технодрома и живая проверка 03.12.2026',x['price']]);c.cell(row,5).hyperlink=f'https://lemanapro.ru/product/{sku}/';c.cell(row,10).hyperlink=url
+  row=append(c,[x['status'],sku,name,brand,'Лемана Про',competitor,x['competitor_name'],x['brand'],x['model'],'конкурент',url,x['match'],x['evidence'],x.get('source','выгрузка Технодрома и живая проверка 03.12.2026'),x['price']]);c.cell(row,5).hyperlink=f'https://lemanapro.ru/product/{sku}/';c.cell(row,10).hyperlink=url
 # remove previously unlocated SKU now represented by a candidate
 represented={x['sku'] for x in checks}
 for n in range(nf.max_row,1,-1):
