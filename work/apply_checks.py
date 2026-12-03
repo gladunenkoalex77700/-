@@ -21,7 +21,7 @@ selected = []
 for c in checks:
     assert c['status'] in ('ПОДТВЕРЖДЕНО','ОТКЛОНЕНО','НА ПРОВЕРКУ')
     found = indexed.get((c['sku'], c['id']), [])
-    if len(found) != 1 or control.cell(found[0],1).value != 'НА ПРОВЕРКУ' or 'карточка не открывалась' not in str(control.cell(found[0],13).value):
+    if len(found) != 1 or control.cell(found[0],1).value != 'НА ПРОВЕРКУ' or not any(t in str(control.cell(found[0],13).value) for t in ('карточка не открывалась', 'тип товара по URL не подтверждён')):
         raise ValueError(f'Пара отсутствует, неоднозначна или уже обработана: {c["sku"]} {c["id"]}')
     selected.append((c, found[0]))
 assert len({(c['sku'], c['id']) for c,_ in selected}) == len(selected)
@@ -70,7 +70,7 @@ for row in summary.iter_rows(min_row=2):
     if label in values:row[1].value=values[label]
     for (status,host),number in src.items():
         if label.strip()==f'{status}: {host}': row[1].value=number
-    if label.startswith('Живая проверка карточек'):row[1].value='Прежний журнал утрачен; 8 новых проверок пар 03.12.2026, подробности в work/new_checks.json'
+    if label.startswith('Живая проверка карточек'):row[1].value='Прежний журнал проверок частично утрачен; новые партии и доказательства сохранены в work/checks_*.json и work/new_checks.json'
 # The original workbook's counters for missing SKUs remain valid: no candidate was added or removed.
 assert upload.max_row == details.max_row
 pairs=[(str(r[0]),r[7]) for r in list(details.values)[1:]] + [(str(r[1]),r[10]) for r in list(control.values)[1:]]
